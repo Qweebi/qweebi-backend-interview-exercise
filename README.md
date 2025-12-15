@@ -9,6 +9,11 @@ A Fastify + PostgreSQL backend application for the interview exercise.
 npm install
 ```
 
+2. Start database
+```bash
+docker-compose up -d
+```
+
 2. Set up your database connection:
 ```bash
 cp .env.example .env
